@@ -44,13 +44,13 @@ Each **120Ω Resistor** is connected to each end of the CAN Bus. Each Driver con
 
 Use the corresponding pin of the 4 channels of TIM3 on the MCU to receive the return signal of the Ultrasonic Sensor, and use the four GPIO pins from PD10 to PD13 on the MCU to trigger 4 Ultrasonic Modules.   
 
-**控制板由锂电池接入电源模块降压提供的 3.3V 电源供电，驱动器电源由锂电池直接接入，使用 12V 电源，驱动器直接为编码器和电机供电。**传感器使用的 5V 电源由控制板内置的变压模块提供。  
+**控制板由锂电池接入电源模块降压提供的 3.3V 电源供电，驱动器电源由锂电池直接接入，使用 12V 电源，驱动器直接为编码器和电机供电。** 传感器使用的 5V 电源由控制板内置的变压模块提供。  
 
 The MCU is powered by a 3.3V power supply which voltage was reduced by a  Power Module from a Lithium Battery. The Driver's power supply is directly connected to the Lithium Battery. The 12V power supply is used, and the Driver directly supplies power to the Encoder and the Motor. The 5V power supply used by Sensors is provided by the transformer built-in the MCU.    
 
 **程序中只包含CAN总线通信与电机驱动部分代码。**  
 
-The program only contains the CAN bus communication and motor driver  code.      
+The program only contains the CAN bus communication and motor driver code.      
 
 ## 机械设计-Mechanical Design
 
@@ -64,7 +64,7 @@ Mechanical drawings are included in the `Mechanics` folder.
 
 **程序中只包含CAN总线通信与电机驱动部分代码。**  
 
-The program only contains the CAN bus communication and motor driver  code.    
+The program only contains the CAN bus communication and motor driver code.    
 
 CAN总线程序与电机驱动程序移植自`Robomodule`厂家提供的库函数模板。  
 
